@@ -1,0 +1,176 @@
+{
+  "archive_url": "https://qarena.ai/proofs/distill/tri96-k8-p1000/tri96-k8-p1000-dsouvage-20261230.zip",
+  "archive": {
+    "sha256": "d8a58f3be1980238c7c75abdc5a1d62ff39061f1fd010bc9e7ef8257c24dbc46",
+    "bytes": 17964259
+  },
+  "instances": [
+    {
+      "instance": "distill/tri96-k8-p1000",
+      "title": "Eight-output T-state distillation, p = 1/1000",
+      "result": "cost ≈ 7.4033894122",
+      "url": "https://qarena.ai/b/distill/leaderboard?i=tri96-k8-p1000",
+      "proof": "https://qarena.ai/proofs/distill/tri96-k8-p1000/tri96-k8-p1000-dsouvage-20261230.zip",
+      "date": "2026-12-30",
+      "method": "Exact triorthogonal classification search (C++/Python), exact fractions & Lean 4.36.0 arithmetic"
+    }
+  ],
+  "files": {
+    "optimal-eight/Bounds.lean": {
+      "bytes": 3851,
+      "sha256": "2b570e7ca7ae751f2e8a899fe21a0a3debbcd13458944d5c601ce3c75432ef5e"
+    },
+    "optimal-eight/README.md": {
+      "bytes": 5388,
+      "sha256": "dc222d833424640b18c3f9cc2bf64b4170694a9f378cfd5009362b59e6992d84"
+    },
+    "optimal-eight/check.py": {
+      "bytes": 6669,
+      "sha256": "cb52d7081054bd92ce49e5509bc5da20b077a502684f366fe10487885659f012"
+    },
+    "optimal-eight/data/LICENSE_DATA.md": {
+      "bytes": 1924,
+      "sha256": "ddfaf5a5a17fc596ee190f63a0acdfd24d48a81b57f24e402204358d0ddc3e64"
+    },
+    "optimal-eight/data/README.md": {
+      "bytes": 2232,
+      "sha256": "776f454f002c240a25941b1849814db6b09e19a273a9017108098a99346cc832"
+    },
+    "optimal-eight/data/c48-m07.utspace": {
+      "bytes": 1600,
+      "sha256": "0ea351e42e5828e36c0d0ad6043900e35268040ede4568b2df24f342f4b5acd8"
+    },
+    "optimal-eight/data/c52-m07.utspace": {
+      "bytes": 3040,
+      "sha256": "cf9eaf07354257fb9260e086a15a7e432c70aab4abd0350e9d1b509c79659eff"
+    },
+    "optimal-eight/data/c52-m08.utspace": {
+      "bytes": 42277184,
+      "sha256": "9541be761e4a488bacfc6f1c25ba57d5ca2be9ab90fc5f6e73d5313738093305"
+    },
+    "optimal-eight/data/pareto_frontier.json": {
+      "bytes": 140223,
+      "sha256": "2a6855bc82ff67c5c7f5d9730abf9d32ea1a28ee1f126a627e5d85d0bafa670f"
+    },
+    "optimal-eight/logical.md": {
+      "bytes": 14088,
+      "sha256": "fcfa9829458cecd3044eb6068e4e38cbf7db956b4665bfb7223405951a8a7553"
+    },
+    "optimal-eight/proof.md": {
+      "bytes": 13184,
+      "sha256": "8c4fab0c6c9eafcd6f2e7c98e1fdfc92eeefc1cc5c7e3f55663da1db87ad9e47"
+    },
+    "optimal-eight/replay.py": {
+      "bytes": 4891,
+      "sha256": "4d041063ca58167e4f47b8fb8b71ac49edb02b7c5a6517fc165f99851aac4e5b"
+    },
+    "optimal-eight/score.json": {
+      "bytes": 511,
+      "sha256": "443b887efb7c56e0c2cbf3664a217a749edee570d107d45e17037f6658023611"
+    },
+    "optimal-eight/src/affine.hpp": {
+      "bytes": 4475,
+      "sha256": "38e5aeeff5a003185357ea4068bdf96e3f7c6b011b3adaef2a896c8607a2e212"
+    },
+    "optimal-eight/src/catalogue.cpp": {
+      "bytes": 4303,
+      "sha256": "b56738494cfabbef2d62aa0f51b353083bd0d79528d27911ccb12eb829912e4c"
+    },
+    "optimal-eight/src/center7.cpp": {
+      "bytes": 4018,
+      "sha256": "584aa98fd16689138e11be0a9cb274c8ca8f3f92aa9f7b9025ed779240337595"
+    },
+    "optimal-eight/src/compare.hpp": {
+      "bytes": 2291,
+      "sha256": "6c0aa953893e8e30358e22d9264a7da3acb282040652341b75a9621b4cf774cc"
+    },
+    "optimal-eight/src/cubic.hpp": {
+      "bytes": 4054,
+      "sha256": "59e77a7bed8f8fc23a83d208277de309a3d0dac201f02e17f70cb2d924d5a05f"
+    },
+    "optimal-eight/src/cubic7.cpp": {
+      "bytes": 3559,
+      "sha256": "635ec81525b871568d4065bb74865e96cb7918b531716cac407307165d390341"
+    },
+    "optimal-eight/src/direct8.cpp": {
+      "bytes": 4499,
+      "sha256": "ce36a2cfc47d00bcb38b0c6181a8fe1903437727795e2110292e63f0640f2050"
+    },
+    "optimal-eight/src/exhaust.cpp": {
+      "bytes": 2734,
+      "sha256": "565e8671b4d47a52527a2c05bb291f012b764f18838eb7e8383a871e1eee9682"
+    },
+    "optimal-eight/src/filtered.hpp": {
+      "bytes": 4322,
+      "sha256": "e1618b2abe4615677149cebc5c795734b1a8748c8c552e68c139947050611137"
+    },
+    "optimal-eight/src/four.hpp": {
+      "bytes": 2919,
+      "sha256": "ca7749ea240c5c607828291c9e23c31839d10d39a70d3ec779c28cb55e1a8d8d"
+    },
+    "optimal-eight/src/geometry.hpp": {
+      "bytes": 3615,
+      "sha256": "3c0494b25b3b461720967cb827852c5d7845f0e9e27c3987c8dd6b176de0d75d"
+    },
+    "optimal-eight/src/lift.hpp": {
+      "bytes": 2389,
+      "sha256": "ec27aae00eb9e7ec328db3d8d5bfba2c0d4d451c3387b2183c2cbc711c768b39"
+    },
+    "optimal-eight/src/lift9.cpp": {
+      "bytes": 2436,
+      "sha256": "0d9ec45da1b76de6cece16458c0d65a51ed449efc869f5466d2339f415b87c33"
+    },
+    "optimal-eight/src/prefilter.hpp": {
+      "bytes": 830,
+      "sha256": "24632f1ba829dc4dfa074a66c84b764791f29bad3bb57a945e08f2ba68a110a6"
+    },
+    "optimal-eight/src/rank9.cpp": {
+      "bytes": 1995,
+      "sha256": "9a0461bd794371fdd281c1968638ac42fb066aa9ab03fe7ca63f41e8edd2d167"
+    },
+    "optimal-eight/src/scout7.cpp": {
+      "bytes": 2209,
+      "sha256": "b94a758b1d4a44e3bb48f930f52b361502b297eac4635d5c6304555053c4b94a"
+    },
+    "optimal-eight/src/slices-two.cpp": {
+      "bytes": 890,
+      "sha256": "fb2991bc2cb3736a1bc79c1a066e0d8ba5bc61e27a1b3fb8d1d9442c10bcc69e"
+    },
+    "optimal-eight/src/slices.cpp": {
+      "bytes": 959,
+      "sha256": "536ce6c93488af87c562a9c9ef8104198815b7c957a1cdada01cc0872be2d4ac"
+    },
+    "optimal-eight/src/slices.hpp": {
+      "bytes": 2518,
+      "sha256": "c7adfdfab9c06c424936b5504200ff200c44f7a6b77ce1d131b05458be73ed97"
+    },
+    "optimal-eight/src/tensorcheck.hpp": {
+      "bytes": 3283,
+      "sha256": "20b44a8be87e1d358463ede8f329f23363df88b3afe78ef38ed51e49f7f24568"
+    },
+    "optimal-eight/src/triple-lifts.cpp": {
+      "bytes": 3691,
+      "sha256": "ea3b79c05bc86c236eba0bc083dfc16159559aa931c67f33836b15a9b312e73b"
+    },
+    "optimal-eight/src/triples8.cpp": {
+      "bytes": 2323,
+      "sha256": "031225ee6b1b4ffa01ecf07a9206ec30e7bad9ee3345160d2e902a5f4f87345b"
+    },
+    "optimal-eight/src/triples9.cpp": {
+      "bytes": 1008,
+      "sha256": "80956b803a66db02d832ec480862ce8e09c1b18382ea967b6230d17f2b5d2d6e"
+    },
+    "optimal-eight/supports.md": {
+      "bytes": 15483,
+      "sha256": "4b7efc20a09614c467847d33c9ad1cb5e23b67233d5618df0a932e2b200dd0a2"
+    },
+    "optimal-eight/ties.txt": {
+      "bytes": 4285,
+      "sha256": "fd0555c6a829b8962ff8cf93dd1e72965de03e0d2d691301c58ed17793fcad31"
+    },
+    "optimal-eight/witness.json": {
+      "bytes": 922,
+      "sha256": "8f25ce7610af755cbd21b70b12e35b7149df922e23315445817de3c7b184b87c"
+    }
+  }
+}
